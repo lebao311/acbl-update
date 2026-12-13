@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.55",
-    "date":  "2026-12-12",
+    "version":  "1.0.56",
+    "date":  "2026-12-13",
     "notes":  [
-                  "Cải thiện \u0026 sửa lỗi."
+                  "Thêm nguồn VPN Surfshark — đổi được IP nhiều nước hơn, có sẵn trong tool, khỏi cài hay nhập gì."
               ]
 }
